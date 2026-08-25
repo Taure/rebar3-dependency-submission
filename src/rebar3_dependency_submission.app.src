@@ -10,5 +10,7 @@
         crypto
     ]},
     {env, []},
-    {modules, []}
+    {modules, []},
+    {licenses, ["MIT"]},
+    {links, [{"GitHub", "https://github.com/Taure/rebar3-dependency-submission"}]}
 ]}.
